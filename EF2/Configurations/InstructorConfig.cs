@@ -15,6 +15,12 @@ namespace EF2.Configurations
         {
             ins.HasKey(ins => ins.Id);
             ins.Property(ins => ins.Id).UseIdentityColumn(1,1);
+            ins.Property(ins => ins.DeptId).HasColumnName("DeptId");
+
+            ins.HasOne(ins=>ins.WorksAtDepartment)
+                .WithMany(D=>D.AssignedInstructors)
+                .HasForeignKey(ins=>ins.DeptId)
+                .OnDelete(DeleteBehavior.NoAction);
         }
     }
 }

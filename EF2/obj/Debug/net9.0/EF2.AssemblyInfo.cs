@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EF2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e87cf78edb0abe17f0718453c31aed323f3b4fd9")]
 [assembly: System.Reflection.AssemblyProductAttribute("EF2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EF2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

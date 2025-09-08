@@ -19,7 +19,7 @@ namespace EF2.Contexts
         }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder) =>
 
-            optionsBuilder.UseSqlServer("Server=.;Database=ItiDB;Trusted_Connection=true;TrustServerCertificate=true");
+            optionsBuilder.UseSqlServer("Server=.;Database=ItiDB;Trusted_Connection=true;TrustServerCertificate=true").UseLazyLoadingProxies();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder) =>
 
@@ -28,7 +28,18 @@ namespace EF2.Contexts
    
         public DbSet<Department> Departments { get; set; }
         public DbSet<Instructor> instructors { get; set; }
-       
+        public DbSet<Student> Students { get; set; }
+
+        public DbSet<Course> Courses { get; set; }
+
+        public DbSet<StudentCourse> StudentCourses { get; set; }
+
+        public DbSet<InstructorCourses> InstructorCourses { get; set; }
+
+
+
+
+
 
     }
 }

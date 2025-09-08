@@ -17,10 +17,17 @@ namespace EF2.Models
 
         public DateTime HiringDate { get; set; }
 
-        public Instructor Inst { get; set; }
-        [ForeignKey("Inst")]
-        public int InstId { get; set; }
+        [InverseProperty(nameof(Instructor.ManagedDepartment))]
+        public virtual Instructor Manager { get; set; } // Navigation Prop to -> ManagedDept
 
+        [ForeignKey(nameof(Manager))]
+        public int ManagerId { get; set; }
+
+        [InverseProperty(nameof(Instructor.WorksAtDepartment))]
+        public virtual ICollection<Instructor> AssignedInstructors { get; set; } = new HashSet<Instructor>();
+
+        [InverseProperty(nameof (Student.StudiesAtDepartment))]
+        public virtual ICollection<Student> AssignedStudents { get; set; } = new HashSet<Student>();
 
     }
 }

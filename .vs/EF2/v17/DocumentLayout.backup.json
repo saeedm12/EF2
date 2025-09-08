@@ -11,16 +11,12 @@
       "RelativeMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|solutionrelative:ef2\\models\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|d:\\backend\\c# projects\\entity framework\\ef2\\ef2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|solutionrelative:ef2\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|d:\\backend\\c# projects\\entity framework\\ef2\\ef2\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|solutionrelative:ef2\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|d:\\backend\\c# projects\\entity framework\\ef2\\ef2\\configurations\\instructorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|solutionrelative:ef2\\configurations\\instructorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|d:\\backend\\c# projects\\entity framework\\ef2\\ef2\\contexts\\itidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D2515B14-2925-403F-8F19-989AA62772BA}|EF2\\EF2.csproj|solutionrelative:ef2\\contexts\\itidbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,36 +26,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
-            },
-            {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "InstructorConfig.cs",
-              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Configurations\\InstructorConfig.cs",
-              "RelativeDocumentMoniker": "EF2\\Configurations\\InstructorConfig.cs",
-              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Configurations\\InstructorConfig.cs",
-              "RelativeToolTip": "EF2\\Configurations\\InstructorConfig.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBAAAAA/AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Program.cs",
+              "RelativeDocumentMoniker": "EF2\\Program.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Program.cs*",
+              "RelativeToolTip": "EF2\\Program.cs*",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGYAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T12:47:58.753Z",
+              "WhenOpened": "2025-09-08T22:07:31.75Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Department.cs",
-              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Department.cs",
-              "RelativeDocumentMoniker": "EF2\\Models\\Department.cs",
-              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Department.cs",
-              "RelativeToolTip": "EF2\\Models\\Department.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAYAAAAdAAAAAAAAAA==",
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "EF2\\Models\\Student.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Student.cs",
+              "RelativeToolTip": "EF2\\Models\\Student.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T12:29:11.273Z",
+              "WhenOpened": "2025-09-08T23:22:17.446Z",
               "EditorCaption": ""
             },
             {
@@ -70,35 +62,26 @@
               "RelativeDocumentMoniker": "EF2\\Models\\Instructor.cs",
               "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Instructor.cs",
               "RelativeToolTip": "EF2\\Models\\Instructor.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAzwA0AAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwBkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T12:28:59.476Z",
+              "WhenOpened": "2025-09-08T22:12:11.844Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ItiDbContext.cs",
-              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Contexts\\ItiDbContext.cs",
-              "RelativeDocumentMoniker": "EF2\\Contexts\\ItiDbContext.cs",
-              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Contexts\\ItiDbContext.cs",
-              "RelativeToolTip": "EF2\\Contexts\\ItiDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T12:28:42.456Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Program.cs",
-              "RelativeDocumentMoniker": "EF2\\Program.cs",
-              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Program.cs*",
-              "RelativeToolTip": "EF2\\Program.cs*",
-              "ViewState": "AgIAACQAAAAAAAAAAAAiwDIAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EF2\\Models\\Department.cs",
+              "ToolTip": "D:\\Backend\\C# Projects\\Entity Framework\\EF2\\EF2\\Models\\Department.cs",
+              "RelativeToolTip": "EF2\\Models\\Department.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBQAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-02T12:25:05.379Z",
+              "WhenOpened": "2025-09-08T22:01:45.235Z",
               "EditorCaption": ""
             }
           ]

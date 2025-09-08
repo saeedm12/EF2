@@ -144,3 +144,9 @@ D:\Backend\C# Projects\Entity Framework\EF2\EF2\obj\Debug\net9.0\refint\EF2.dll
 D:\Backend\C# Projects\Entity Framework\EF2\EF2\obj\Debug\net9.0\EF2.pdb
 D:\Backend\C# Projects\Entity Framework\EF2\EF2\obj\Debug\net9.0\EF2.genruntimeconfig.cache
 D:\Backend\C# Projects\Entity Framework\EF2\EF2\obj\Debug\net9.0\ref\EF2.dll
+D:\Backend\C# Projects\Entity Framework\EF2\EF2\obj\Debug\net9.0\EF2.sourcelink.json
+D:\Backend\C# Projects\Entity Framework\EF2\EF2\bin\Debug\net9.0\Castle.Core.dll
+D:\Backend\C# Projects\Entity Framework\EF2\EF2\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Proxies.dll
+D:\Backend\C# Projects\Entity Framework\EF2\EF2\bin\Debug\net9.0\System.Diagnostics.EventLog.dll
+D:\Backend\C# Projects\Entity Framework\EF2\EF2\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+D:\Backend\C# Projects\Entity Framework\EF2\EF2\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
